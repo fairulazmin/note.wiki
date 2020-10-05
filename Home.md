@@ -1,4 +1,4 @@
 - Vim
   - [Vim surround](https://github.com/fairulazmin/note/wiki/Vim-surround)
-- Git
+- [Git](https://github.com/fairulazmin/note/wiki/Git)
 - [React](https://github.com/fairulazmin/note/wiki/React)
