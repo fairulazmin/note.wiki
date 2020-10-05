@@ -38,7 +38,7 @@
 
 **change inside (**, `ci(`
 
-![img](https://github.com/fairulazmin/note/blob/main/readme_img/ci(.gif)
+![img](https://github.com/fairulazmin/note/blob/main/readme_img/ci\(.gif)
 
 **change inside tag**, `cit`
 
