@@ -35,3 +35,11 @@
 **delete surround tag**, `dst`
 
 ![img](https://github.com/fairulazmin/note/blob/main/readme_img/dst.gif)
+
+**change inside (**, `ci(`
+
+![img](https://github.com/fairulazmin/note/blob/main/readme_img/ci(.gif)
+
+**change inside tag**, `cit`
+
+![img](https://github.com/fairulazmin/note/blob/main/readme_img/cit.gif)
