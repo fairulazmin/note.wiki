@@ -1,4 +1,4 @@
-## Install vim airline
+## Install [vim airline](https://vimawesome.com/plugin/vim-airline-superman)
 
 ### Add plugin
 
