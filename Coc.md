@@ -209,3 +209,6 @@ run checkhealth command
 ```
 :checkhealth
 ```
+Ensure health#coc#check is OK
+
+![health](https://github.com/fairulazmin/note/blob/main/coc_img/coc.png)
