@@ -2,7 +2,7 @@
 
 ### Add plugin
 
-open the `~/.config/nvim/vim-plug/plugins.vim` and `~/.vim/vim-plug/plugins.vim` file via nvim/vim and add the following code:
+open the `~/.vim/vim-plug/plugins.vim` and `~/.config/nvim/vim-plug/plugins.vim` file via nvim/vim and add the following code:
 
 ```
 call plug#begin('~/.vim/autoload/plugged')
