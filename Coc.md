@@ -212,3 +212,99 @@ run checkhealth command
 Ensure health#coc#check is OK
 
 ![health](https://github.com/fairulazmin/note/blob/main/coc_img/coc.png)
+
+### Install extensions
+
+#### Neovim
+Open Neovim
+
+```
+nvim
+```
+run CocInstall command
+```
+:CocInstall coc-css coc-emmet coc-explorer coc-json coc-prettier coc-python coc-tsserver coc-vimlsp
+```
+
+### Set Coc config
+
+#### Neovim
+Open Neovim
+
+```
+nvim
+```
+run config command
+```
+:CocConfig
+```
+add following command
+```
+{
+  "coc.preferences.formatOnSaveFiletypes": [
+    "css",
+    "markdown",
+    "javascript",
+    "javascriptreact",
+    "html",
+    "json",
+    "python"
+  ]
+}
+```
+
+to check list of coc extensions
+```
+:CocList extensions
+```
+
+### Set Coc explorer
+
+#### Neovim
+Open `coc.vim` file
+
+```
+nvim ~/.config/nvim/vim-plug/coc.vim
+```
+add the following commands at the bottom
+
+```
+" Explorer
+let g:coc_explorer_global_presets = {
+  \   '.vim': {
+  \     'root-uri': '~/.vim',
+  \   },
+  \   'tab': {
+  \     'position': 'tab',
+  \     'quit-on-open': v:true,
+  \   },
+  \   'floating': {
+  \     'position': 'floating',
+  \     'open-action-strategy': 'sourceWindow',
+  \   },
+  \   'floatingTop': {
+  \     'position': 'floating',
+  \     'floating-position': 'center-top',
+  \     'open-action-strategy': 'sourceWindow',
+  \   },
+  \   'floatingLeftside': {
+  \     'position': 'floating',
+  \     'floating-position': 'left-center',
+  \     'floating-width': 50,
+  \     'open-action-strategy': 'sourceWindow',
+  \   },
+  \   'floatingRightside': {
+  \     'position': 'floating',
+  \     'floating-position': 'right-center',
+  \     'floating-width': 50,
+  \     'open-action-strategy': 'sourceWindow',
+  \   },
+  \   'simplify': {
+  \     'file-child-template': '[selection | clip | 1] [indent][icon | 1] [filename omitCenter 1]'
+  \   }
+  \ }
+
+nmap <space>e :CocCommand explorer<CR>
+nmap <space>f :CocCommand explorer --preset floating<CR>
+autocmd BufEnter * if (winnr("$") == 1 && &filetype == 'coc-explorer') | q | endif
+```
