@@ -16,7 +16,7 @@ touch ~/.vimrc
 Make directory for Neovim config
 
 ```
- mkdir ~/.config/nvim
+mkdir ~/.config/nvim
 ```
 
 Create an init.vim file
@@ -74,28 +74,22 @@ set clipboard=unnamedplus " ALWAYS use the clipboard for ALL operations (instead
 set incsearch             " While typing a search command, show where the pattern, as it was typed so far, matches. The matched string is highlighted.
 set cursorline            " Highlight the screen line of the cursor with CursorLine
 set relativenumber        " Show the line number relative to the line with the cursor in front of each line.
+set belloff=all           " Stop annoying bell
 ```
 
 ### Source the settings file
-Add the following line to `init.vim`
 
 #### Vim
-
+Add the following line to `.vimrc`
 ```
 source $HOME/.vim/general/settings.vim
 ```
 
 #### Neovim
-
+Add the following line to `init.vim`
 ```
 source $HOME/.config/nvim/general/settings.vim
 ```
-
-
-
-
-
-
 
 
 ## Set key mapping
@@ -144,31 +138,22 @@ nnoremap <silent> <S-TAB> :bprevious<CR>
 ```
 
 ### Source the settings file
-Add the following line to `init.vim`
 
 #### Vim
-
+Add the following line to `.vimrc`
 ```
 source $HOME/.vim/keys/mapping.vim
 ```
 
 #### Neovim
-
+Add the following line to `init.vim`
 ```
 source $HOME/.config/nvim/keys/mapping.vim
 ```
 
-
-
-
-
-
-
-
 ## Install plugin manager
-
-#### Vim
 ### Download [plug.vim](https://github.com/junegunn/vim-plug) and put it in the "autoload" directory.
+#### Vim
 
 ```
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
@@ -220,6 +205,7 @@ open the `~/.config/nvim/vim-plug/plugins.vim` and `~/.vim/vim-plug/plugins.vim`
 call plug#begin('~/.vim/autoload/plugged')
   " Plugin for Git
   Plug 'tpope/vim-fugitive'
+
   " Provide mappings to easily delete, change and add surroundings in pairs
   Plug 'tpope/vim-surround'
 call plug#end()
@@ -227,16 +213,14 @@ call plug#end()
 
 ### Source the plugins
 
-Add the following line to `init.vim`
-
 #### Vim
-
+Add the following line to `.vimrc`
 ```
 source $HOME/.vim/vim-plug/plugins.vim
 ```
 
 #### Neovim
-
+Add the following line to `init.vim`
 ```
 source $HOME/.config/nvim/vim-plug/plugins.vim
 ```
