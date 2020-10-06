@@ -3,5 +3,6 @@
   - [Vim surround](https://github.com/fairulazmin/note/wiki/Vim-surround)
   - [Vim airline](https://github.com/fairulazmin/note/wiki/Vim-airline)
   - [Vim canoline](https://github.com/fairulazmin/note/wiki/Vim-canoline)
+  - [Coc](https://github.com/fairulazmin/note/wiki/Coc)
 - [Git](https://github.com/fairulazmin/note/wiki/Git)
 - [React](https://github.com/fairulazmin/note/wiki/React)
