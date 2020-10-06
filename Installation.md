@@ -75,6 +75,7 @@ set incsearch             " While typing a search command, show where the patter
 set cursorline            " Highlight the screen line of the cursor with CursorLine
 set relativenumber        " Show the line number relative to the line with the cursor in front of each line.
 set belloff=all           " Stop annoying bell
+set background=dark       " Tell vim the background color
 ```
 
 ### Source the settings file
@@ -199,7 +200,7 @@ touch ~/.config/nvim/vim-plug/plugins.vim
 
 Get various of plugins from [VimAwesome](https://vimawesome.com/)
 
-open the `~/.config/nvim/vim-plug/plugins.vim` and `~/.vim/vim-plug/plugins.vim` file via nvim/vim and add the following code:
+open the `~/.vim/vim-plug/plugins.vim` and `~/.config/nvim/vim-plug/plugins.vim` file via nvim/vim and add the following code:
 
 ```
 call plug#begin('~/.vim/autoload/plugged')
