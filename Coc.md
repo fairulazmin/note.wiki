@@ -197,3 +197,15 @@ Add the following line to `init.vim`
 source $HOME/.config/nvim/vim-plug/coc.vim
 ```
 
+### Check health
+
+#### Neovim
+Open Neovim
+
+```
+nvim
+```
+run checkhealth command
+```
+:checkhealth
+```
