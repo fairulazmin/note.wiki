@@ -67,7 +67,9 @@ Create a airline.vim file
 touch ~/.config/nvim/theme/airline.vim
 ```
 
+### Add settings
 
+open the `~/.vim/theme/airline.vim` or `~/.config/nvim/theme/airline.vim` file via vim and add the following code:
 ```
     let g:airline_powerline_fonts = 1
 
@@ -105,8 +107,6 @@ touch ~/.config/nvim/theme/airline.vim
     let g:airline_symbols.linenr = '☰'
     let g:airline_symbols.maxlinenr = ''
 ```
-
-
 
 ### Source the plugins
 
