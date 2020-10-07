@@ -1,0 +1,34 @@
+## [Vim gutter](https://vimawesome.com/plugin/vim-gitgutter)
+A Vim plugin which shows a git diff in the sign column. It shows which lines have been added, modified, or removed.
+```
+Plug 'airblade/vim-gitgutter'
+```
+
+## [Dracula theme](https://vimawesome.com/plugin/vim)
+Dark theme for vim
+```
+Plug 'dracula/vim'
+```
+
+## [Vim fugitive](https://vimawesome.com/plugin/fugitive-vim)
+Vim plugin for Git
+```
+Plug 'tpope/vim-fugitive'
+```
+
+## [Rainbow parentheses](https://vimawesome.com/plugin/rainbow-parentheses-vim)
+Better rainbow parentheses
+```
+Plug 'kien/rainbow_parentheses.vim'
+```
+
+## [Auto pairs](https://vimawesome.com/plugin/auto-pairs)
+```
+Plug 'jiangmiao/auto-pairs'
+```
+
+## [Prettier](https://vimawesome.com/plugin/vim-prettier-who-speaks)
+A vim plugin wrapper for prettier
+```
+Plug 'prettier/vim-prettier'
+```
