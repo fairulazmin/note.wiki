@@ -1,4 +1,4 @@
-- [Vim](https://github.com/fairulazmin/note/wiki/Vim)
+- Vim
   - [Installation](https://github.com/fairulazmin/note/wiki/Installation)
   - [Vim airline](https://github.com/fairulazmin/note/wiki/Vim-airline)
   - [Vim canoline](https://github.com/fairulazmin/note/wiki/Vim-canoline)
