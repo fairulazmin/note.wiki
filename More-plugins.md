@@ -10,6 +10,12 @@ Dark theme for vim
 Plug 'dracula/vim'
 ```
 
+## [Vim surround](https://vimawesome.com/plugin/surround-vim)
+Vim plugin for Git
+```
+Plug 'tpope/vim-surround'
+```
+
 ## [Vim fugitive](https://vimawesome.com/plugin/fugitive-vim)
 Vim plugin for Git
 ```
