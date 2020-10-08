@@ -121,3 +121,17 @@ gb             -   gotoSource:buffer
 **change inside tag**, `cit`
 
 ![img](https://github.com/fairulazmin/note/blob/main/readme_img/cit.gif)
+
+## [Sneak](Plug 'justinmk/vim-sneak')
+```
+s{char}{char}  -   search forward
+S{char}{char}  -   search backward
+;              -   to go to the next match
+```
+
+## [Commentary](https://vimawesome.com/plugin/commentary-vim)
+```
+gcc            -   comment out a line
+gcap           -   comment out a paragraph
+gc             -   comment out the selection in visual mode
+```
