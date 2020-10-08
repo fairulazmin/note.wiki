@@ -71,9 +71,9 @@ CTRL+w +       -   Incrementally increase the window's height.
 ```
 <space>e       -   open explorer
 <space>f       -   open explorer (floating window)
-s              -   open:split
-E              -   open:vsplit
-t              -   open:tab
+s              -   open and split current window horizontally
+E              -   open and split current window vertically
+t              -   open in new tab
 .              -   toggleHidden
 gf             -   gotoSource:file
 gb             -   gotoSource:buffer
