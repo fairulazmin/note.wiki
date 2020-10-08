@@ -38,3 +38,9 @@ Much simpler way to use some motions in vim
 ```
 Plug 'easymotion/vim-easymotion'
 ```
+
+## [Commentary](https://vimawesome.com/plugin/commentary-vim)
+Comment stuff out
+```
+Plug 'tpope/vim-commentary'
+```
