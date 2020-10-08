@@ -2,6 +2,7 @@
   - [Installation](https://github.com/fairulazmin/note/wiki/Installation)
   - [Vim airline](https://github.com/fairulazmin/note/wiki/Vim-airline)
   - [Coc](https://github.com/fairulazmin/note/wiki/Coc)
+  - [Vim sneak](https://github.com/fairulazmin/note/wiki/Vim-sneak)
   - [More plugins](https://github.com/fairulazmin/note/wiki/More-plugins)
 - [Git](https://github.com/fairulazmin/note/wiki/Git)
 - [React](https://github.com/fairulazmin/note/wiki/React)
