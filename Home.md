@@ -63,7 +63,9 @@ CTRL+w -       -   Incrementally decrease the window's height.
 CTRL+w +       -   Incrementally increase the window's height.
 ```
 ## Neovim
+```
 :term          -   open terminal
+```
 
 ## [Coc explorer](https://github.com/weirongxu/coc-explorer) (Neovim only)
 ```
@@ -136,4 +138,9 @@ S{char}{char}  -   search backward
 gcc            -   comment out a line
 gcap           -   comment out a paragraph
 gc             -   comment out the selection in visual mode
+```
+
+## [Coc-Prettier](https://github.com/neoclide/coc-prettier)
+```
+:Prettier      -   format current buffer
 ```
