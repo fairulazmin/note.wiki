@@ -54,6 +54,13 @@ Create a sneak.vim file
 touch ~/.config/nvim/vim-plug/sneak.vim
 ```
 
+### Add settings
+
+open the `~/.vim/vim-plug/sneak.vim` or `~/.config/nvim/vim-plug/sneak.vim` file via vim and add the following code:
+```
+let g:sneak#label = 1
+```
+
 ### Source the plugins
 
 #### Vim
