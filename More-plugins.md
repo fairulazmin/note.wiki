@@ -44,3 +44,9 @@ Comment stuff out
 ```
 Plug 'tpope/vim-commentary'
 ```
+
+## [Multiple cursors](https://github.com/terryma/vim-multiple-cursors)
+Multiple edit
+```
+Plug 'terryma/vim-multiple-cursors'
+```
