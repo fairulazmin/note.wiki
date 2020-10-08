@@ -1,7 +1,6 @@
 - Vim
   - [Installation](https://github.com/fairulazmin/note/wiki/Installation)
   - [Vim airline](https://github.com/fairulazmin/note/wiki/Vim-airline)
-  - [Vim canoline](https://github.com/fairulazmin/note/wiki/Vim-canoline)
   - [Coc](https://github.com/fairulazmin/note/wiki/Coc)
   - [More plugins](https://github.com/fairulazmin/note/wiki/More-plugins)
 - [Git](https://github.com/fairulazmin/note/wiki/Git)
