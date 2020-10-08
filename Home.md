@@ -157,3 +157,10 @@ gc             -   comment out the selection in visual mode
 ```
 :Prettier      -   format current buffer
 ```
+
+## [Multiple cursors](https://github.com/terryma/vim-multiple-cursors/wiki/Keystrokes-for-example-gifs)
+```
+<Ctrl>+n       -   add a new virtual cursor + selection on the next match
+<Ctrl>+x       -   skip the next match
+<Ctrl>+p       -   remove current virtual cursor + selection and go back on previous match
+```
