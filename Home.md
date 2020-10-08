@@ -62,7 +62,7 @@ CTRL+w -       -   Incrementally decrease the window's height.
 CTRL+w +       -   Incrementally increase the window's height.
 ```
 
-## [Coc explorer](https://github.com/weirongxu/coc-explorer)
+## [Coc explorer](https://github.com/weirongxu/coc-explorer) (Neovim only)
 ```
 <space>e       -   open explorer
 <space>f       -   open explorer (floating window)
