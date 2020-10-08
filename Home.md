@@ -60,6 +60,8 @@ CTRL+w <       -   Incrementally increase the window to the left.
 CTRL+w -       -   Incrementally decrease the window's height.
 CTRL+w +       -   Incrementally increase the window's height.
 ```
+## [Neovim]
+:term          -   open terminal
 
 ## [Coc explorer](https://github.com/weirongxu/coc-explorer) (Neovim only)
 ```
