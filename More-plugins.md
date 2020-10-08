@@ -33,8 +33,8 @@ Plug 'kien/rainbow_parentheses.vim'
 Plug 'jiangmiao/auto-pairs'
 ```
 
-## [Prettier](https://vimawesome.com/plugin/vim-prettier-who-speaks)
-A vim plugin wrapper for prettier
+## [Easymotion](https://vimawesome.com/plugin/easymotion)
+Much simpler way to use some motions in vim
 ```
-Plug 'prettier/vim-prettier'
+Plug 'easymotion/vim-easymotion'
 ```
