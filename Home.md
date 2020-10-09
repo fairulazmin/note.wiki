@@ -5,6 +5,7 @@
   - [Coc](https://github.com/fairulazmin/note/wiki/Coc)
   - [Vim sneak](https://github.com/fairulazmin/note/wiki/Vim-sneak)
   - [More plugins](https://github.com/fairulazmin/note/wiki/More-plugins)
+- [SpaceVim](https://github.com/fairulazmin/note/wiki/SpaceVim)
 - [Git](https://github.com/fairulazmin/note/wiki/Git)
 - [React](https://github.com/fairulazmin/note/wiki/React)
 
