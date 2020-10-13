@@ -1,3 +1,4 @@
+- [Zsh](https://github.com/fairulazmin/note/wiki/Zsh)
 - [Vim](https://github.com/fairulazmin/note/wiki/Home/_edit)
   - [Installation](https://github.com/fairulazmin/note/wiki/Installation)
   - [Vim airline](https://github.com/fairulazmin/note/wiki/Vim-airline)
