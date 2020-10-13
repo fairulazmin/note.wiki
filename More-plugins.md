@@ -56,3 +56,9 @@ Fancy start screen
 ```
 Plug 'mhinz/vim-startify'
 ```
+
+## [Indentline](https://vimawesome.com/plugin/indentline)
+A vim plugin to display the indention levels with thin vertical lines
+```
+Plug 'yggdroot/indentline'
+```
