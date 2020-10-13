@@ -36,3 +36,5 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 ```
 
 Restart terminal and configure Powerlevel10k configuration wizard
+
+Set Screen Background Color to RGB(40,44,52)
