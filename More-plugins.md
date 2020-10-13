@@ -50,3 +50,9 @@ Multiple edit
 ```
 Plug 'terryma/vim-multiple-cursors'
 ```
+
+## [Starfify](https://vimawesome.com/plugin/vim-startify)
+Fancy start screen
+```
+Plug 'mhinz/vim-startify'
+```
