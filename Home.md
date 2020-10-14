@@ -5,6 +5,7 @@
   - [Dracula](https://github.com/fairulazmin/note/wiki/Dracula)
   - [Coc](https://github.com/fairulazmin/note/wiki/Coc)
   - [Vim sneak](https://github.com/fairulazmin/note/wiki/Vim-sneak)
+  - [Tagbar](https://github.com/fairulazmin/note/wiki/Tagbar)
   - [More plugins](https://github.com/fairulazmin/note/wiki/More-plugins)
 - [SpaceVim](https://github.com/fairulazmin/note/wiki/SpaceVim)
 - [Git](https://github.com/fairulazmin/note/wiki/Git)
