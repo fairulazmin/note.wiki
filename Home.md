@@ -13,6 +13,7 @@
 ---
 
 # Commands / Shortcuts
+
 ## [Vim](https://gist.github.com/tuxfight3r/0dca25825d9f2608714b)
 ### NORMAL MODE -> INSERT MODE
 ```
@@ -73,13 +74,14 @@ gT                  -   go to previous tab
 
 ## Key mapping
 ```
-kj                -   escape from insert
+kj                -   escape from insert/visual mode
 <Tab>             -   go to next buffer
 <Shift>+<Tab>     -   go to previous buffer
-<Alt>+j           -   decrease size horizontally
-<Alt>+k           -   increase size horizontally
-<Alt>+h           -   decrease size vertically
-<Alt>+l           -   increase size vertically
+<Alt>+j           -   decrease window size horizontally
+<Alt>+k           -   increase window size horizontally
+<Alt>+h           -   decrease window size vertically
+<Alt>+l           -   increase window size vertically
+<F9>              -   run python or javascript code
 ```
 
 ## [Coc explorer](https://github.com/weirongxu/coc-explorer) (Neovim only)
@@ -89,7 +91,7 @@ kj                -   escape from insert
 s                 -   open and split current window horizontally
 E                 -   open and split current window vertically
 t                 -   open in new tab
-.                 -   toggleHidden
+.                 -   toggle hidden files
 gf                -   gotoSource:file
 gb                -   gotoSource:buffer
 
@@ -165,4 +167,9 @@ gc             -   comment out the selection in visual mode
 <Ctrl>+n       -   add a new virtual cursor + selection on the next match
 <Ctrl>+x       -   skip the next match
 <Ctrl>+p       -   remove current virtual cursor + selection and go back on previous match
+```
+
+## [Tagbar](https://github.com/preservim/tagbar)
+```
+<F8>           -   open tagbar
 ```
