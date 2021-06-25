@@ -1,4 +1,4 @@
-Press <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>p</kbd> and select Preferences: Open Settings (JSON)
+Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> and select Preferences: Open Settings (JSON)
 Add code below
 ```
 {
