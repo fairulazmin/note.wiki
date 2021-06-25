@@ -1,4 +1,4 @@
-Press ctrl+shift+p and select Preferences: edit settings (JSON)
+Press ctrl+shift+p and select Preferences: Open Settings (JSON)
 Add code below
 ```
 {
