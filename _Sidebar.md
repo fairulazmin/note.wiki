@@ -1,4 +1,4 @@
-- [VSCode] (https://github.com/fairulazmin/note/wiki/VSCode)
+- [VSCode](https://github.com/fairulazmin/note/wiki/VSCode)
 - [Zsh](https://github.com/fairulazmin/note/wiki/Zsh)
 - [Vim](https://github.com/fairulazmin/note/wiki/Home/_edit)
   - [Installation](https://github.com/fairulazmin/note/wiki/Installation)
