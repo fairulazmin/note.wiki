@@ -1,8 +1,7 @@
+Press ctrl+shift+p and select Preferences: edit settings (JSON)
+Add code below
 ```
 {
-    "workbench.colorTheme": "Ayu Mirage",
-    "liveServer.settings.donotShowInfoMsg": true,
-    "editor.fontFamily": "Monaco, Consolas, 'Courier New', monospace",
     "vim.easymotion": true,
     "vim.surround": true,
     "vim.incsearch": true,
