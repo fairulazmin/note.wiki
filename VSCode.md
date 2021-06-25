@@ -1,3 +1,4 @@
+```
 {
     "workbench.colorTheme": "Ayu Mirage",
     "liveServer.settings.donotShowInfoMsg": true,
@@ -118,3 +119,4 @@
     },
     "editor.formatOnSave": true,
 }
+```
