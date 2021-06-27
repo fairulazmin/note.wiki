@@ -45,5 +45,7 @@ import 'bootstrap/dist/css/bootstrap.css'
 ```
 npm i font-awesome
 ```
-
-
+Inside **index.js** add
+```
+import 'font-awesome/css/font-awesome.css'
+```
