@@ -36,7 +36,7 @@ npm start
 ```
 npm i bootstrap
 ```
-#### Inside **index.js** add
+Inside **index.js** add
 ```
 import 'bootstrap/dist/css/bootstrap.css'
 ```
