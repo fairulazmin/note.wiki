@@ -32,7 +32,7 @@ npm start
 
 ## Install dependencies
 
-### Bootstrap
+### [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
 ```
 npm i bootstrap
 ```
