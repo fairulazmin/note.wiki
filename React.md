@@ -37,7 +37,7 @@ npm start
 npm i bootstrap
 ```
 
-### Font Awesome
+### [Font Awesome](https://fontawesome.com/)
 ```
 npm i font-awesome
 ```
