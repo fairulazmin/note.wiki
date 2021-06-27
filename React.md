@@ -30,4 +30,16 @@ cd app-name
 npm start
 ```
 
+## Install dependencies
+
+### Bootstrap
+```
+npm i bootstrap
+```
+
+### Font Awesome
+```
+npm i font-awesome
+```
+
 
