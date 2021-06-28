@@ -56,8 +56,6 @@ Add code below
       "before": ["<leader>", "f"],
       "commands": ["revealInExplorer"]
     }
-
-
 ```
 
 ## VSCode Extensions
