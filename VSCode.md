@@ -19,6 +19,12 @@ Add code below
       "after": ["<Esc>"]
     }
   ],
+  "vim.visualModeKeyBindings": [
+    {
+      "before": ["k", "j"],
+      "after": ["<Esc>"]
+    }
+  ],
   "vim.normalModeKeyBindings": [
     {
       "before": ["<tab>"],
@@ -50,15 +56,7 @@ Add code below
       "before": ["<leader>", "f"],
       "commands": ["revealInExplorer"]
     }
-  ],
-  "vim.leader": "<space>",
-  "vim.handleKeys": {
-    "<C-a>": false,
-    "<C-f>": false
-  },
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnSave": true
-}
+
 
 ```
 
