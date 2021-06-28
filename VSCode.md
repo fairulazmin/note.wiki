@@ -120,3 +120,11 @@ Add code below
     "editor.formatOnSave": true,
 }
 ```
+
+## VSCode Extensions
+[Ayu](https://marketplace.visualstudio.com/items?itemName=teabyii.ayu)
+[Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
+[VSCodeVim](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim)
+[LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+[Prettier - Code Formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+[PrintCode](https://marketplace.visualstudio.com/items?itemName=nobuhito.printcode)
