@@ -6,6 +6,7 @@ Add code below
   "workbench.colorTheme": "Ayu Mirage",
   "liveServer.settings.donotShowInfoMsg": true,
   "editor.fontFamily": "Monaco, Consolas, 'Courier New', monospace",
+  "emmet.includeLanguages": { "javascript": "html" },
   "vim.easymotion": true,
   "vim.surround": true,
   "vim.incsearch": true,
