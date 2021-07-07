@@ -58,7 +58,7 @@ Inside **index.js** add
 ```
 import { BrowserRouter } from 'react-router-dom'
 ```
-Wrap <App /> inside index.js with <BrowserRouter>
+Wrap _App_ inside **index.js** with _BrowserRouter_
 ```
 <BrowserRouter><App /><BrowserRouter/>
 ```
