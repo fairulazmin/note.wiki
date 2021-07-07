@@ -49,3 +49,25 @@ Inside **index.js** add
 ```
 import 'font-awesome/css/font-awesome.css'
 ```
+
+### [React Router](https://reactrouter.com/web/guides/quick-start)
+```
+npm i react-router-dom
+```
+Inside **index.js** add
+```
+import { BrowserRouter } from 'react-router-dom'
+```
+Wrap <App /> inside index.js with <BrowserRouter>
+```
+<BrowserRouter><App /><BrowserRouter/>
+```
+
+### [Lodash](https://lodash.com/)
+```
+npm i react-router-dom
+```
+Inside component add
+```
+import _ from 'lodash'
+```
