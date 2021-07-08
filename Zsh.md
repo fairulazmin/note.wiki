@@ -38,3 +38,12 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 Restart terminal and configure Powerlevel10k configuration wizard
 
 Set Screen Background Color to RGB(40,44,52)
+
+## Install [zsh auto suggestion](https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md)
+```
+git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+```
+Add the plugin to the list of plugins for Oh My Zsh
+```
+plugins=(git zsh-autosuggestions)
+```
