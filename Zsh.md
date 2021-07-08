@@ -30,7 +30,7 @@ rm -rf fonts
 ```
 Then, change the font type in terminal
 
-## Open `~/.zshrc` file and edit command as below
+## Open _zshrc_ file by typing `vim ~/.zshrc` and edit command as below
 ```
 ZSH_THEME="powerlevel10k/powerlevel10k"
 ```
