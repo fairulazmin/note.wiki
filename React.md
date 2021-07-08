@@ -63,9 +63,9 @@ Wrap _App_ inside **index.js** with _BrowserRouter_
 <BrowserRouter><App /><BrowserRouter/>
 ```
 
-### [React Joi](https://www.npmjs.com/package/react-joi)
+### [Joi](https://github.com/sideway/joi#readme)
 ```
-npm i react-joi
+npm i joi
 ```
 
 ### [Lodash](https://lodash.com/)
