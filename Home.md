@@ -17,6 +17,12 @@
 # Commands / Shortcuts
 
 ## [Vim](https://gist.github.com/tuxfight3r/0dca25825d9f2608714b)
+### NORMAL MODE
+```
+u                   -   undo
+<Ctrl>+r            -   redo
+```
+
 ### NORMAL MODE -> INSERT MODE
 ```
 cc                  -   Delete current line and enter insert mode (unlike dd which leaves you in normal mode)
