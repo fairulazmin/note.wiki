@@ -81,6 +81,8 @@ kj                -   escape from insert/visual mode
 <Shift>+<Tab>     -   go to previous buffer
 <Alt>+j           -   move line down
 <Alt>+k           -   move line up
+<Alt>+h           -   reduce window size
+<Alt>+l           -   enlarge window size
 <F9>              -   run python or javascript code
 ```
 
