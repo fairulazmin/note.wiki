@@ -184,3 +184,10 @@ gc             -   comment out the selection in visual mode
 ```
 <F8>           -   open tagbar
 ```
+
+## [Bracey](https://github.com/turbio/bracey.vim)
+```
+:Bracey        -   start Bracey server
+:BraceyStop    -   shutdown the server and stop sending commands
+:BraceyReload  -   force the current web page to be reloaded
+```
