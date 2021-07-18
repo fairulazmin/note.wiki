@@ -21,6 +21,7 @@
 ```
 u                   -   undo
 <Ctrl>+r            -   redo
+:14                 -   go to line 14
 ```
 
 ### NORMAL MODE -> INSERT MODE
