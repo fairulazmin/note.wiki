@@ -39,6 +39,12 @@ D                   -   Delete until end of line
 ```
 ~                   -   Swap case under selection
 ```
+### VISUAL BLOCK
+```
+<Ctrl-v>            -   Enter visual block mode
+<Shift-I>           -   insert
+<Shift-A>           -   append
+```
 ### BUFFERS
 ```
 :ls                 -   list / show available buffers
