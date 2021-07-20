@@ -112,7 +112,7 @@ gb                -   gotoSource:buffer
 a                 -   addFile
 A                 -   addDirectory
 r                 -   rename
-
+df                -   delete file
 ```
 
 ## [Vim surround](https://github.com/tpope/vim-surround)
