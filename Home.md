@@ -94,10 +94,12 @@ gT                  -   go to previous tab
 kj                -   escape from insert/visual mode
 <Tab>             -   go to next buffer
 <Shift>+<Tab>     -   go to previous buffer
-<Alt>+j           -   move line down
-<Alt>+k           -   move line up
-<Alt>+h           -   reduce window size
-<Alt>+l           -   enlarge window size
+<Alt>+j           -   reduce window size vertically
+<Alt>+k           -   enlarge window size vertically
+<Alt>+h           -   reduce window size horizontally
+<Alt>+l           -   enlarge window size horizontally
+<Alt+UP>          -   move line up
+<Alt-DOWN>        -   move line down
 <F9>              -   run python or javascript code
 ```
 
