@@ -113,6 +113,7 @@ t                 -   open in new tab
 .                 -   toggle hidden files
 gf                -   gotoSource:file
 gb                -   gotoSource:buffer
+<Ctrl-o>          -   undo to previous buffer
 a                 -   addFile
 A                 -   addDirectory
 r                 -   rename
