@@ -194,7 +194,7 @@ gc             -   comment out the selection in visual mode
 
 ## [Tagbar](https://github.com/preservim/tagbar)
 ```
-<F8>           -   open tagbar
+<F9>           -   open tagbar (run javascript or python)
 ```
 
 ## [Bracey](https://github.com/turbio/bracey.vim)
