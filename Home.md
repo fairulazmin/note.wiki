@@ -203,3 +203,8 @@ gc             -   comment out the selection in visual mode
 :BraceyStop    -   shutdown the server and stop sending commands
 :BraceyReload  -   force the current web page to be reloaded
 ```
+
+## [Vim Trailing Whitespace](https://github.com/bronson/vim-trailing-whitespace)
+```
+:FixWhitespace -   fix the whitespace errors
+```
