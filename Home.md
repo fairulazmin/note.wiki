@@ -210,3 +210,9 @@ gc             -   comment out the selection in visual mode
 ```
 :FixWhitespace -   fix the whitespace errors
 ```
+
+## [Vim Floaterm](https://github.com/voldikss/vim-floaterm)
+```
+<F7>           -   Open a floaterm window
+<F12>          -   Open or hide the floaterm window
+```
