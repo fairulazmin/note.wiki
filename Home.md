@@ -22,6 +22,8 @@
 u                   -   undo
 <Ctrl>+r            -   redo
 :14                 -   go to line 14
+<Ctrl>+z            -   switch to terminal
+fg                  -   get back to vim screen
 ```
 
 ### NORMAL MODE -> INSERT MODE
