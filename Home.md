@@ -216,3 +216,8 @@ gc             -   comment out the selection in visual mode
 <F7>           -   Open a floaterm window
 <F12>          -   Open or hide the floaterm window
 ```
+
+## [Nvim Toggle Terminal](https://github.com/caenrique/nvim-toggle-terminal)
+```
+<Ctrl>+z       -   Toggle terminal
+```
