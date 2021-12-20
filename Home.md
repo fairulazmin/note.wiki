@@ -196,7 +196,12 @@ gc             -   comment out the selection in visual mode
 
 ## [Tagbar](https://github.com/preservim/tagbar)
 ```
-<F9>           -   open tagbar (run javascript or python)
+<F8>           -   open tagbar
+```
+
+## Run Javascript or Python Code
+```
+<F9>           -   run javascript or python code
 ```
 
 ## [Bracey](https://github.com/turbio/bracey.vim)
@@ -204,6 +209,27 @@ gc             -   comment out the selection in visual mode
 :Bracey        -   start Bracey server
 :BraceyStop    -   shutdown the server and stop sending commands
 :BraceyReload  -   force the current web page to be reloaded
+```
+
+## [Tabular](https://vimawesome.com/plugin/tabular)
+```
+<Leader>a#     -   align region at #
+<Leader>a%     -   align region at %
+<Leader>a&     -   align region at &
+<Leader>a(     -   align region at (
+<Leader>a)     -   align region at )
+<Leader>a[     -   align region at [
+<Leader>a]     -   align region at ]
+<Leader>a{     -   align region at {
+<Leader>a}     -   align region at }
+<Leader>a,     -   align region at ,
+<Leader>a.     -   align region at .
+<Leader>a:     -   align region at :
+<Leader>a;     -   align region at ;
+<Leader>a=     -   align region at =
+<Leader>a-     -   align region at -
+<Leader>a"     -   align region at "
+<Leader>a'     -   align region at '
 ```
 
 ## [Vim Trailing Whitespace](https://github.com/bronson/vim-trailing-whitespace)
